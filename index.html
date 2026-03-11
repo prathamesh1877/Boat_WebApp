@@ -1,0 +1,1157 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>boAt Clone</title>
+    <link rel="icon" href="Images/best_seller.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <style>
+        .card-bottom-shadow {
+            box-shadow: 0 4px 6px -2px rgba(0, 0, 0, 0.15);
+            /* Only bottom */
+        }
+
+        .ellipsis-2-lines {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            /* Number of lines */
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top bg-white py-2 px-3">
+        <div class="container-fluid">
+            <!-- Brand Logo -->
+            <a class="navbar-brand" href="#">
+                <img src="Images/boAt_logo_black_24889e30-925c-4185-a028-9fef497a8e44.svg" height="40" alt="Boat">
+            </a>
+
+            <!-- Hamburger Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Collapsible Content -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <!-- Nav Links -->
+                <ul class="navbar-nav flex-lg-grow-1 justify-content-lg-evenly mb-2 mb-lg-0">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Categories
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">True Wireless Earbuds</a></li>
+                            <li><a class="dropdown-item" href="#">Wireless Speakers</a></li>
+                            <li><a class="dropdown-item" href="#">Neckbands</a></li>
+                            <li><a class="dropdown-item" href="#">Smartwatches</a></li>
+                            <li><a class="dropdown-item" href="#">Wireless Headphones</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="personalisation.html">boAt Personalisation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="corperate_orders.html">Corporate Orders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            More
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Daily Deals</a></li>
+                            <li><a class="dropdown-item" href="#">Blogs</a></li>
+                            <li><a class="dropdown-item" href="#">Refer & Earn</a></li>
+                            <li><a class="dropdown-item" href="#">Careers</a></li>
+                            <li><a class="dropdown-item" href="#">Social Responsibility</a></li>
+                            <li><a class="dropdown-item" href="#">Store Locator</a></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <!-- Search and Icons -->
+                <form class="d-flex align-items-center position-relative mt-2 mt-lg-0">
+                    <div class="position-relative me-3" style="width: 100%; max-width: 300px;">
+                        <input class="form-control ps-5 bg-light rounded-pill" type="search"
+                            placeholder='Search "Smartwatches"' aria-label="Search">
+                        <i class="bi bi-search position-absolute start-0 top-50 translate-middle-y ms-3 text-muted"></i>
+                    </div>
+                    <a href="#" class="text-dark fs-5 mx-2"><i class="bi bi-person"></i></a>
+                    <a href="#" class="text-dark fs-5 mx-2"><i class="bi bi-bag"></i></a>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Carousel -->
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="Images/Artboard_1_957c5372-02f1-4d77-955b-9646de3b144d_1400x.png"
+                    class="d-block w-100 img-fluid" alt="Slide 1" style="height: auto; object-fit: cover; width: 100%">
+            </div>
+            <div class="carousel-item">
+                <img src="Images/Artboard_1_b055ad3c-a797-463e-b6e5-eabb050997db_1400x.png"
+                    class="d-block w-100 img-fluid" alt="Slide 2" style="height: auto; object-fit: cover; width: 100%">
+            </div>
+            <div class="carousel-item">
+                <img src="Images/Best_palaced_to_buy_boat_desktop_banner_1400x.png" class="d-block w-100 img-fluid"
+                    alt="Slide 2" style="height: auto; object-fit: cover; width: 100%">
+            </div>
+            <div class="carousel-item">
+                <img src="Images/silicon-cover-new-web_1400x.jpg" class="d-block w-100 img-fluid" alt="Slide 2"
+                    style="height: auto; object-fit: cover; width: 100%">
+            </div>
+        </div>
+
+        <!-- Optional Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+
+    <!-- Product Categories -->
+
+    <div class="container-fluid px-5 mt-5">
+        <h4 class="mb-3">Big <b>Deals</b></h4>
+
+        <!-- Pills -->
+        <div class="d-flex flex-wrap gap-3 mb-4">
+            <span class="badge rounded-pill bg-dark text-white px-3 py-2">All Deals</span>
+            <span class="text-secondary">True Wireless Earbuds</span>
+            <span class="text-secondary">Smartwatches</span>
+            <span class="text-secondary">Speakers And Soundbars</span>
+            <span class="text-secondary">Neckbands And Headphones</span>
+        </div>
+
+        <!-- Product Cards Responsive Grid -->
+        <div class="row g-2">
+
+            <!-- Card -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/AD_181_pro_1.png" class="card-img-top img-fluid" alt=""
+                        style="border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Airdopes 181 Pro</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹1,099</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹4,990</small>
+                            <small class="text-success">78% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ... Card 2 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/AD_Alpha_new_colors.png" class="card-img-top img-fluid" alt=""
+                        style="border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Airdopes Alpha</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹949</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹3,490</small>
+                            <small class="text-success">73% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/wave_sigma_3_co.png" class="card-img-top img-fluid" alt=""
+                        style="height: 200px; object-fit: cover; border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Wave Sigma 3</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹1,499</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹8,999</small>
+                            <small class="text-success">83% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/LR_d8741870-118f-4524-a3c2-8f4dc0d2f72d.png" class="card-img-top img-fluid" alt=""
+                        style="border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Rockerz 450 Pro</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹1,699</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹3,990</small>
+                            <small class="text-success">57% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/r255pro_55d805bc-f2e1-4861-9533-8eee57081305.jpg" class="card-img-top img-fluid"
+                        alt="" style="height: 200px; object-fit: cover; border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Rockerz 255 Pro+</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹1,199</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹3,990</small>
+                            <small class="text-success">70% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/lifestyle_fa0c8e05-1196-4276-9a93-95cf23091f5d.jpg" class="card-img-top img-fluid"
+                        alt="" style="border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>Energyshroom PB401</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹1,699</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹4,490</small>
+                            <small class="text-success">62% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Offer Banner -->
+    <div class="container-fluid px-3 px-md-5 my-4">
+        <h4 class="mb-3">Explore <strong>Nirvana</strong></h4>
+        <div class="w-100">
+            <img src="https://www.boat-lifestyle.com/cdn/shop/files/Crystal-strip_1400x.gif?v=1742558015"
+                class="img-fluid rounded-3 w-100" alt="Nirvana Offer Banner">
+        </div>
+    </div>
+
+    <!-- Shop by Categegory  -->
+
+    <div class="container-fluid px-3 px-md-5 my-5">
+        <h4 class="mb-4">Shop by <strong>Categories</strong></h4>
+
+        <div class="row text-center g-3">
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/True-wireless-earbuds_small.png" class="img-fluid mb-1" style="height: 80px;"
+                    alt="TWS">
+                <p class="mb-0 small"><strong>True Wireless Earbuds</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Neckbands_06214c1a-5e30-48ea-ac14-4a6bff679f48_100x.png" class="img-fluid mb-1"
+                    style="height: 80px;" alt="Neckbands">
+                <p class="mb-0 small"><strong>Neckbands</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Smartwatches_88f12bcf-24bd-4e3a-aacb-ecc204f62179.png" class="img-fluid mb-1"
+                    style="height: 80px;" alt="Smart Watches">
+                <p class="mb-0 small"><strong>Smart Watches</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/nirvana_52689447-c1bb-4bb8-8fa0-0496e3715fc0.png" class="img-fluid mb-1"
+                    style="height: 80px;" alt="Nirvana">
+                <p class="mb-0 small"><strong>Nirvana</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Wireless-Headphones.png" class="img-fluid mb-1" style="height: 80px;"
+                    alt="Wireless Headphones">
+                <p class="mb-0 small"><strong>Wireless Headphones</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Wireless-Speaker.png" class="img-fluid mb-1" style="height: 80px;"
+                    alt="Wireless Speakers">
+                <p class="mb-0 small"><strong>Wireless Speakers</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Wired-Headphones_small.png" class="img-fluid mb-1" style="height: 80px;"
+                    alt="Wired Headphones">
+                <p class="mb-0 small"><strong>Wired Headphones</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Wired-Earphones.png" class="img-fluid mb-1" style="height: 80px;"
+                    alt="Wired Earphones">
+                <p class="mb-0 small"><strong>Wired Earphones</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Soundbars_d9a7bdfd-e780-4581-ab85-f2e86f84cd28.png" class="img-fluid mb-1"
+                    style="height: 80px;" alt="Soundbars">
+                <p class="mb-0 small"><strong>Soundbars</strong></p>
+            </div>
+
+            <div class="col-6 col-sm-4 col-md-3 col-lg">
+                <img src="Images/Gaming-Headphones_small.png" class="img-fluid mb-1" style="height: 80px;"
+                    alt="Gaming Headphones">
+                <p class="mb-0 small"><strong>Gaming Headphones</strong></p>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Explore Bestsellers  -->
+
+    <div class="container-fluid px-5 my-5">
+        <h4 class="mb-4">Explore <b>Bestsellers</b></h4>
+
+        <div class="row text-center gx-2">
+            <!-- Smartwatches -->
+            <div class="col-6 col-md-3">
+                <video class="w-100 rounded-4"
+                    src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_RUxbhR7CvjkNtlFUDxgw9.mp4" muted loop
+                    autoplay playsinline onmouseover="this.play()"
+                    onmouseout="this.pause(); this.currentTime = 0;"></video>
+                <h6 class="fw-semibold mb-2">Smartwatches</h6>
+            </div>
+
+            <!-- Wireless Earbuds -->
+            <div class="col-6 col-md-3">
+                <video class="w-100 rounded-4"
+                    src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_Bejc8URjU1NSXdhabLCmD.mp4" muted loop
+                    autoplay playsinline onmouseover="this.play()"
+                    onmouseout="this.pause(); this.currentTime = 0;"></video>
+                <h6 class="fw-semibold mb-2">Wireless Earbuds</h6>
+            </div>
+
+            <!-- Neckbands -->
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+                <video class="w-100 rounded-4"
+                    src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_OyJHanx4QSdUN3OVGTO7C.mp4" muted loop
+                    autoplay playsinline onmouseover="this.play()"
+                    onmouseout="this.pause(); this.currentTime = 0;"></video>
+                <h6 class="fw-semibold mb-2">Neckbands</h6>
+            </div>
+
+            <!-- Headphones -->
+            <div class="col-6 col-md-3 mt-4 mt-md-0">
+                <video class="w-100 rounded-4"
+                    src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_CpsRIdJWtpXyFN3enwbXd.mp4" muted loop
+                    autoplay playsinline onmouseover="this.play()"
+                    onmouseout="this.pause(); this.currentTime = 0;"></video>
+                <h6 class="fw-semibold mb-2">Headphones</h6>
+            </div>
+        </div>
+    </div>
+
+    <!-- Best of boAt  -->
+
+    <div class="container-fluid px-5 mt-5">
+        <h4 class="mb-3">Best Of <b>boAt</b></h4>
+
+        <div class="d-flex flex-wrap gap-3 mb-4">
+            <span class="badge rounded-pill bg-secondary-subtle fs-6 text-black px-3 py-1">Best Sellers</span>
+            <span class="text-secondary">Home Theatre Systems & Soundbars</span>
+            <span class="text-secondary">Top Earbuds</span>
+            <span class="text-secondary">Top Watches</span>
+            <span class="text-secondary">Car Accessories</span>
+        </div>
+        <div class="row g-2">
+
+            <!-- Card 1 -->
+            <div class="col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/131_f04f74fd-45d4-4614-85cf-6ccf69c4cf90.jpg" class="card-img-top img-fluid" alt=""
+                        style="border-radius: 0.6rem; width: 100%; height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Airdopes 131</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹749</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹2,990</small>
+                            <small class="text-success">75% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ... Card 2 -->
+            <div class="col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/141_ls.jpg" class="card-img-top img-fluid" alt="" style="border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Airdopes 141</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹849</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹4,490</small>
+                            <small class="text-success">83% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/AD_161.png" class="card-img-top img-fluid" alt="" style=" border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Airdopes 161</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹849</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹2,999</small>
+                            <small class="text-success">63% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/r255pro_55d805bc-f2e1-4861-9533-8eee57081305.jpg" class="card-img-top img-fluid"
+                        alt="" style="height: 200px; object-fit: cover; border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Rockerz 255 Pro+</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹1,199</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹3,990</small>
+                            <small class="text-success">70% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/AD_Alpha_new_colors.png" class="card-img-top img-fluid" alt=""
+                        style=" border-radius: 0.6rem;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Airdopes Alpha</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹749</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹3,999</small>
+                            <small class="text-success">73% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-sm-6 col-md-4 col-lg-3 col-xl-2">
+                <div class="card bg-light h-100 card-bottom-shadow" style="border: 1px solid rgba(211, 208, 208, 0.2);">
+                    <img src="Images/Nirvana_Ion.jpg" class="card-img-top img-fluid" alt=""
+                        style="border-radius: 0.6rem; width: 100%; height: 200px; object-fit: cover;">
+                    <div class="card-body">
+                        <h6 class="card-title fs-6 text-nowrap"><b>boAt Nirvana Ion</b></h6>
+                        <hr style="border-top: 1px dashed #000; margin: 6px 0;">
+                        <p class="card-text mb-1 fs-5"><b>₹1,699</b></p>
+                        <p class="mb-0">
+                            <small class="text-decoration-line-through text-muted">₹7,490</small>
+                            <small class="text-success">82% off</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Join the tribe  -->
+
+    <div class="container-fluid px-5 my-4">
+        <h4 class="mb-3">Join the <b>Tribe</b></h4>
+
+        <!-- Mobile view: scrollable -->
+        <div class="d-flex d-lg-none gap-3 overflow-auto pb-3">
+
+            <!--video card-1  -->
+            <div style="flex: 0 0 auto; width: 240px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_wj3yj65nlj5wjjw3kolikmm0.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard1_0684daf7-e7d9-4224-9724-07271a45c73a_200x200.png?v=1698315950"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Airdopes 71</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,799</b> <del class="text-secondary">₹3,990</del> <span
+                                class="text-success fw-semibold">55% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-2  -->
+            <div style="flex: 0 0 auto; width: 240px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_iopw61jyiqp2ur4lkmb8v99z.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard8_200x200.png?v=1704949292"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Airdopes 161 Pro</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,299</b> <del class="text-secondary">₹4,990</del> <span
+                                class="text-success fw-semibold">75% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-3  -->
+            <div style="flex: 0 0 auto; width: 240px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_rc2jan2cq4z130ey73re7bau.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/products/c2386af9-4349-432f-8ba5-2b6aa06025c8_200x200.png?v=1744005712"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Rockerz 245 Pro</p>
+                        <p class="mb-0 small"><b class="fs-5">₹799</b> <del class="text-secondary">₹2,990</del> <span
+                                class="text-success fw-semibold">75% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-4  -->
+            <div style="flex: 0 0 auto; width: 240px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_n8398cnfdzlxagw1ywk4qsxr.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/products/2_257ea3cf-47d8-47db-97dc-8878c43d0c25_200x200.png?v=1668424790"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Airdopes 100</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,099</b> <del class="text-secondary">₹3,990</del> <span
+                                class="text-success fw-semibold">65% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-5  -->
+            <div style="flex: 0 0 auto; width: 240px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_j88xq8kqgwevksxkcw33z5ub.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/WaveSigma-FI_Biege01_200x200.png?v=1692856673"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Wave Sigma</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,999</b> <del class="text-secondary">₹7,990</del> <span
+                                class="text-success fw-semibold">75% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ... -->
+        </div>
+
+        <!-- Tablet and above: grid layout -->
+        <div class="row d-none d-lg-flex g-2 justify-content-start">
+            <!--video card-1 -->
+            <div style="width: 250px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_wj3yj65nlj5wjjw3kolikmm0.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard1_0684daf7-e7d9-4224-9724-07271a45c73a_200x200.png?v=1698315950"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Airdopes 71</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,799</b> <del class="text-secondary">₹3,990</del> <span
+                                class="text-success fw-semibold">53% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-2 -->
+            <div style="width: 250px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_iopw61jyiqp2ur4lkmb8v99z.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard8_200x200.png?v=1704949292"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Airdopes 161 Pro</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,399</b> <del class="text-secondary">₹4,990</del> <span
+                                class="text-success fw-semibold">73% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-3 -->
+            <div style="width: 250px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_rc2jan2cq4z130ey73re7bau.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/products/c2386af9-4349-432f-8ba5-2b6aa06025c8_200x200.png?v=1744005712"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Rockerz 245 Pro</p>
+                        <p class="mb-0 small"><b class="fs-5">₹799</b> <del class="text-secondary">₹2,990</del> <span
+                                class="text-success fw-semibold">73% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-4 -->
+            <div style="width: 250px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_n8398cnfdzlxagw1ywk4qsxr.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/products/2_257ea3cf-47d8-47db-97dc-8878c43d0c25_200x200.png?v=1668424790"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Airdopes 100</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,099</b> <del class="text-secondary">₹3,990</del> <span
+                                class="text-success fw-semibold">63% off</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!--video card-5 -->
+            <div style="width: 250px; height: 500px;">
+                <div class="position-relative text-center border rounded-3 h-100">
+                    <video class="w-100 rounded-top-3" muted autoplay loop playsinline
+                        style="height: 380px; object-fit: cover;">
+                        <source src="https://www.boat-lifestyle.com/cdn/shop/files/quinn_j88xq8kqgwevksxkcw33z5ub.mp4"
+                            type="video/mp4">
+                    </video>
+                    <span class="position-absolute start-50 translate-middle-x" style="bottom: 95px;">
+                        <img src="https://cdn.shopify.com/s/files/1/0057/8938/4802/files/WaveSigma-FI_Biege01_200x200.png?v=1692856673"
+                            style="border: 2px solid #faf6f6; width: 50px; height: 50px; object-fit: cover; background-color: white;"
+                            alt="Logo">
+                    </span>
+                    <div style="margin-top: 40px;">
+                        <p class="fw-bold mb-1 small">boAt Wave Sigma</p>
+                        <p class="mb-0 small"><b class="fs-5">₹1,999</b> <del class="text-secondary">₹7,990</del> <span
+                                class="text-success fw-semibold">73% off</span></p>
+                    </div>
+                </div>
+            </div>
+            <!-- ... -->
+        </div>
+    </div>
+
+    </div>
+    </div>
+
+
+    <!-- Blogs section  -->
+
+    <div class="container-fluid mt-5" style="padding: 0px 35px;">
+        <h4 class="mb-3"><b>Blogs</b></h4>
+
+        <div class="d-flex flex-wrap gap-3 mb-4">
+            <span class="badge rounded-pill bg-secondary-subtle fs-6 text-black px-3 py-1">Popular</span>
+            <span class="text-secondary">Latest</span>
+        </div>
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-3">
+
+            <!-- Blog Card 1 -->
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-3 bg-light">
+                    <img src="Images/Gaming_Earbuds_for_Travel-_Compact_and_Portable_Gaming_Solutions_600x.png"
+                        class="card-img-top rounded-top-3" alt="Gaming Earbuds">
+                    <div class="card-body d-flex flex-column">
+                        <small class="text-muted mb-1">21 Mar, 2024</small>
+                        <h5 class="fw-bold mb-2 ellipsis-2-lines" style="font-size: 1.1rem;">
+                            Gaming Earbuds for Travel: Compact and Portable Gaming Solutions
+                        </h5>
+                        <p class="text-muted small ellipsis-2-lines">
+                            When nothing can stop a gamer from entering the arena, we have got gaming earbuds so they
+                            can enter the arena while they travel.
+                        </p>
+                        <a href="#" class="btn btn-dark rounded-pill mt-auto w-100">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Card 2 -->
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-3 bg-light">
+                    <img src="Images/BLOG4_1000x.png" class="card-img-top rounded-top-3" alt="Gaming Earbuds">
+                    <div class="card-body d-flex flex-column">
+                        <small class="text-muted mb-1">21 Mar, 2024</small>
+                        <h5 class="fw-bold mb-2 ellipsis-2-lines" style="font-size: 1.1rem;">
+                            How To Create Watch Faces Using The Watch Face Studio
+                        </h5>
+                        <p class="text-muted small ellipsis-2-lines">
+                             Why Stick to a few watch faces on your smartwatch when you can many. Check out our explainer video on how to customise your watch face.
+                        </p>
+                        <a href="#" class="btn btn-dark rounded-pill mt-auto w-100">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Card 3 -->
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-3 bg-light">
+                    <img src="Images/ANC_for_Work-_How_Noise-Canceling_Headphones_Can_Boost_Productivity_1000x.png"
+                        class="card-img-top rounded-top-3" alt="Gaming Earbuds">
+                    <div class="card-body d-flex flex-column">
+                        <small class="text-muted mb-1">21 Mar, 2024</small>
+                        <h5 class="fw-bold mb-2 ellipsis-2-lines" style="font-size: 1.1rem;">
+                            ANC for Work: How Noise-Cancelling Headphones Can Boost Productivity
+                        </h5>
+                        <p class="text-muted small ellipsis-2-lines">
+                            Noise at the workplace can become annoying sometimes. Don't worry, we have a we have a one stop shop to help you concentrate on your works
+                        </p>
+                        <a href="#" class="btn btn-dark rounded-pill mt-auto w-100">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Blog Card 4 -->
+            <div class="col">
+                <div class="card h-100 shadow-sm rounded-3 bg-light">
+                    <img src="Images/Blog_Dolby_2000x.png" class="card-img-top rounded-top-3" alt="Gaming Earbuds">
+                    <div class="card-body d-flex flex-column">
+                        <small class="text-muted mb-1">21 Mar, 2024</small>
+                        <h5 class="fw-bold mb-2 ellipsis-2-lines" style="font-size: 1.1rem;">
+                           Top 5 Benefits of Having a Dolby Soundbar in Your Home
+                        </h5>
+                        <p class="text-muted small ellipsis-2-lines">
+                             The article states the top 5 benefits of having a Dolby Soundbar in your Home.
+                        </p>
+                        <a href="#" class="btn btn-dark rounded-pill mt-auto w-100">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- In the press section  -->
+
+    <div class="container-fluid mt-4" style="padding: 0px 35px; ">
+        <h4 class="mb-3">In the <b>Press</b></h4>
+
+        <div id="pressCarousel" class="carousel slide user-select-none" data-bs-ride="carousel">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="d-flex flex-row border overflow-hidden" style="height: 280px;">
+
+                        <!-- Left 40% (blue with image) -->
+                        <div class="bg-dark-subtle d-flex justify-content-center align-items-center"
+                            style="width: 38%;">
+                            <img src="Images/Business_World_231x.png" alt="Press Logo"
+                                style="max-width: 80%; max-height: 80%;">
+                        </div>
+
+                        <!-- Right 60% (quote and buttons) -->
+                        <div class="bg-light d-flex flex-column justify-content-center align-items-center text-center p-4"
+                            style="width: 62%;">
+                            <blockquote class="fs-5 mb-5 fs-4 text-secondary">
+                                <p style="text-align: center; font-size: 50px;"><i class="fas fa-quote-right"></i></p>
+                                boAt is the first company from the consumer lifestyle electronics industry to
+                                collaborate with the ICEA to bring out the Indigenous IP.
+                            </blockquote>
+
+                            <!-- Carousel Controls Centered Below Quote -->
+                            <div>
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="prev">
+                                    <i class="fas fa-chevron-left" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="next">
+                                    <i class="fas fa-chevron-right" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-row border overflow-hidden" style="height: 280px;">
+
+                        <!-- Left 40% (blue with image) -->
+                        <div class="bg-dark-subtle d-flex justify-content-center align-items-center"
+                            style="width: 38%;">
+                            <img src="Images/Fashion_Network_231x.png" alt="Press Logo"
+                                style="max-width: 80%; max-height: 80%;">
+                        </div>
+
+                        <!-- Right 60% (quote and buttons) -->
+                        <div class="bg-light d-flex flex-column justify-content-center align-items-center text-center p-4"
+                            style="width: 62%;">
+                            <blockquote class="fs-5 mb-5 fs-4 text-secondary">
+                                <p style="text-align: center; font-size: 50px;"><i class="fas fa-quote-right"></i></p>
+                                Boat, India’s leading wearables brand has named Indian cricketer Jemimah Rodrigues as the newest brand ambassador.
+                            </blockquote>
+
+                            <!-- Carousel Controls Centered Below Quote -->
+                            <div>
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="prev">
+                                    <i class="fas fa-chevron-left" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="next">
+                                    <i class="fas fa-chevron-right" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-row border overflow-hidden" style="height: 280px;">
+
+                        <!-- Left 40% (blue with image) -->
+                        <div class="bg-dark-subtle d-flex justify-content-center align-items-center"
+                            style="width: 38%;">
+                            <img src="Images/Business_Standard_231x.png" alt="Press Logo"
+                                style="max-width: 80%; max-height: 80%;">
+                        </div>
+
+                        <!-- Right 60% (quote and buttons) -->
+                        <div class="bg-light d-flex flex-column justify-content-center align-items-center text-center p-4"
+                            style="width: 62%;">
+                            <blockquote class="fs-5 mb-5 fs-4 text-secondary">
+                                <p style="text-align: center; font-size: 50px;"><i class="fas fa-quote-right"></i></p>
+                                Audio brand boAt scales up to Rs 4,000 crore in net sales for FY 2022-23
+                            </blockquote>
+
+                            <!-- Carousel Controls Centered Below Quote -->
+                            <div>
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="prev">
+                                    <i class="fas fa-chevron-left" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="next">
+                                    <i class="fas fa-chevron-right" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-row border overflow-hidden" style="height: 280px;">
+
+                        <!-- Left 40% (blue with image) -->
+                        <div class="bg-dark-subtle d-flex justify-content-center align-items-center"
+                            style="width: 38%;">
+                            <img src="Images/Hindustan_Times_1737c601-8f79-48c9-bca8-a1e0243acb3f_231x.png"
+                                alt="Press Logo" style="max-width: 80%; max-height: 80%;">
+                        </div>
+
+                        <!-- Right 60% (quote and buttons) -->
+                        <div class="bg-light d-flex flex-column justify-content-center align-items-center text-center p-4"
+                            style="width: 62%;">
+                            <blockquote class="fs-5 mb-5 fs-4 text-secondary">
+                                <p style="text-align: center; font-size: 50px;"><i class="fas fa-quote-right"></i></p>
+                               boAt co-founder Aman Gupta took to Twitter to spread awareness about the mushrooming fake websites.
+                            </blockquote>
+
+                            <!-- Carousel Controls Centered Below Quote -->
+                            <div>
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="prev">
+                                    <i class="fas fa-chevron-left" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="next">
+                                    <i class="fas fa-chevron-right" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="carousel-item">
+                    <div class="d-flex flex-row border overflow-hidden" style="height: 280px;">
+
+                        <!-- Left 40% (blue with image) -->
+                        <div class="bg-dark-subtle d-flex justify-content-center align-items-center"
+                            style="width: 38%;">
+                            <img src="Images/TOI_1_231x.png" alt="Press Logo" style="max-width: 80%; max-height: 80%;">
+                        </div>
+
+                        <!-- Right 60% (quote and buttons) -->
+                        <div class="bg-light d-flex flex-column justify-content-center align-items-center text-center p-4"
+                            style="width: 62%;">
+                            <blockquote class="fs-5 mb-5 fs-4 text-secondary">
+                                <p style="text-align: center; font-size: 50px;"><i class="fas fa-quote-right"></i></p>
+                               Boat launches its first 4G calling smartwatch, Boat Lunar Pro LTE
+                            </blockquote>
+
+                            <!-- Carousel Controls Centered Below Quote -->
+                            <div>
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="prev">
+                                    <i class="fas fa-chevron-left" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                                <button class="btn rounded-circle bg-dark-subtle" style="width: 40px; height: 40px;"
+                                    data-bs-target="#pressCarousel" data-bs-slide="next">
+                                    <i class="fas fa-chevron-right" style="font-size: 1.2rem; color: gray;"></i>
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Footer -->
+    <footer class="text-dark py-5 mt-5" style="background-color: rgb(231, 240, 245);">
+        <div class="container-fluid px-5">
+            <!-- Responsive for mobile/tablet using accordion -->
+            <div class="d-block d-lg-none">
+                <div class="text-center mb-4">
+                    <img src="Images/boAt_logo_black_830768d4-b3b0-4bef-8d5c-494df9bd6cbc.svg" alt="Company Logo"
+                        style="width: 150px;" class="mb-3">
+                    <p class="fs-5 fw-bold">Subscribe to our email alerts!</p>
+                    <input type="email" class="form-control p-2 w-100 mx-auto" style="width: 300px;"
+                        placeholder="Enter your email">
+                </div>
+
+                <div class="accordion" id="footerAccordion">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#shopCollapse">
+                                Shop
+                            </button>
+                        </h2>
+                        <div id="shopCollapse" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+                            <div class="accordion-body">
+                                <ul class="list-unstyled small">
+                                    <li><a href="#" class="text-dark text-decoration-none">Wireless Headphones</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">True Wireless Earbuds</a>
+                                    </li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Wired Headphones</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Wireless Speakers</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Home Audio</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Mobile Accessories</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Smart Watches</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">TRebel</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Misfit Trimmers</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Refer & Earn</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#helpCollapse">
+                                Help
+                            </button>
+                        </h2>
+                        <div id="helpCollapse" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+                            <div class="accordion-body">
+                                <ul class="list-unstyled small">
+                                    <li><a href="#" class="text-dark text-decoration-none">Track Your Order</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Warranty & Support</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Return Policy</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Service Centers</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Bulk Orders</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Why Buy Direct</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#companyCollapse">
+                                Company
+                            </button>
+                        </h2>
+                        <div id="companyCollapse" class="accordion-collapse collapse" data-bs-parent="#footerAccordion">
+                            <div class="accordion-body">
+                                <ul class="list-unstyled small">
+                                    <li><a href="#" class="text-dark text-decoration-none">About boAt</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">News</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Read Our Blog</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Careers</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Security</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Investor Relations</a></li>
+                                    <li><a href="#" class="text-dark text-decoration-none">Social Responsibility</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Original layout for desktop -->
+            <div class="row g-5 d-none d-lg-flex flex-nowrap w-100">
+                <div class="col-md-4 col-lg-3 d-flex flex-column justify-content-center"
+                    style="width: 30%; margin-bottom: 100px;">
+                    <img src="Images/boAt_logo_black_830768d4-b3b0-4bef-8d5c-494df9bd6cbc.svg" alt="Company Logo"
+                        style="width: 150px;" class="mb-3">
+                    <p class="fs-4"><b>Subscribe to our email alerts!</b></p>
+                    <input type="email" class="form-control p-2" placeholder="Enter your email">
+                </div>
+
+                <div class="col-md-4 col-lg-3" style="width: 30%; line-height: 30px;">
+                    <h5 class="mb-3">Shop</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="list-unstyled small">
+                                <li><a href="#" class="text-dark text-decoration-none">Wireless Headphones</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">True Wireless Earbuds</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Wired Headphones</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Wireless Speakers</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Home Audio</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul class="list-unstyled small">
+                                <li><a href="#" class="text-dark text-decoration-none">Mobile Accessories</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Smart Watches</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">TRebel</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Misfit Trimmers</a></li>
+                                <li><a href="#" class="text-dark text-decoration-none">Refer & Earn</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 col-lg-3" style="width: 20%; line-height: 30px;">
+                    <h5 class="mb-3">Help</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-dark text-decoration-none">Track Your Order</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Warranty & Support</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Return Policy</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Service Centers</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Bulk Orders</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Why Buy Direct</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6 col-lg-3" style="width: 20%; line-height: 30px;">
+                    <h5 class="mb-3">Company</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-dark text-decoration-none">About boAt</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">News</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Read Our Blog</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Careers</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Security</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Investor Relations</a></li>
+                        <li><a href="#" class="text-dark text-decoration-none">Social Responsibility</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
